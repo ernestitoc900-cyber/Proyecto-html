@@ -10,7 +10,7 @@ def index():
 
 @app.route("/par")
 def par():
-    return render_template("par.html")
+    return render_template("par.html", resultado=None)
 
 @app.route("/es_par", methods=["POST"])
 def es_par():
@@ -24,7 +24,7 @@ def es_par():
 
 @app.route("/adivina")
 def adivina():
-    return render_template("adivina.html")
+    return render_template("adivina.html", resultado = None)
 
 @app.route("/numero_adivinado", methods=["POST"])
 def numero_adivinado():
@@ -34,7 +34,7 @@ def numero_adivinado():
         resultado = adivina_num.numero_adivinado()
         return render_template("adivina.html", resultado = resultado[0], numero_random = resultado[1])
     except(ValueError):
-        render_template("adivina.html", resultado = None)
+        return render_template("adivina.html", resultado = None)
         
 
 if __name__ == "__main__":

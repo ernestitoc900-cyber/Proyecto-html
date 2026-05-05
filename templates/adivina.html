@@ -12,10 +12,12 @@
             <input type="number" name="num">
             <button type="submit" class="boton-formulario">Enviar</button>
             </form>
-            {% if resultado is true %}
-                <p>Has adivinado el número. El numero era {{ numero_random }}</p>
-            {% else %}
-                <p>No has adivinado el número. El numero era {{ numero_random }}</p>
+            {% if resultado is not none %}
+                {% if resultado is true %}
+                    <p>Has adivinado el número. El numero era {{ numero_random }}</p>
+                {% else %}
+                    <p>No has adivinado el número. El numero era {{ numero_random }}</p>
+                {% endif %}
             {% endif %}
         </div>
     </body>

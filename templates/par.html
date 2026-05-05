@@ -12,10 +12,12 @@
             <input type="number" name="valor">
             <button type="submit" class="boton-formulario">Enviar</button>
             </form>
-            {% if resultado %}
-            <p>"Es par"</p>
-            {% else %}
-            <p> "No es par"</p>
+            {% if resultado is not none %}
+                {% if resultado %}
+                <p>"Es par"</p>
+                {% else %}
+                <p> "No es par"</p>
+                {% endif %}
             {% endif %}
         </div>
     </body>
