@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+}
+
+.contenedor {
+    width: 300px;
+    /* Margin es la distancia del borde hacia afuera */
+    /* 1-Top, botton 2-Right, left */
+    margin: 50px auto;
+    /* Padding es la distancia del borde hacia adentro */
+    /* Se aplica para todo por ser un solo valor */
+    padding: 20px;
+    background-color: #18ff03;
+}
+
+h1 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    margin-top: 7px;
+}
+
+.boton-formulario {
+    width: 100%;
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 8px;
+    margin-top: 7px;
+    border: none;
+}

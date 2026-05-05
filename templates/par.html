@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Numeros Par</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    </head>
+    <body>
+        <div class="contenedor">
+            <form action="{{ url_for('es_par') }}" method="post">
+            <h1>Numeros Par</h1>
+            <label>Ingrese un numero:</label>
+            <input type="number" name="valor">
+            <button type="submit" class="boton-formulario">Enviar</button>
+            </form>
+            {% if resultado %}
+            <p>"Es par"</p>
+            {% else %}
+            <p> "No es par"</p>
+            {% endif %}
+        </div>
+    </body>
+</html>

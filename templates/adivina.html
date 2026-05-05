@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Adivina</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    </head>
+    <body>
+        <div class="contenedor">
+            <form action="{{ url_for('numero_adivinado') }}" method="post">
+            <h1>Adivina</h1>
+            <label>Ingrese un numero:</label>
+            <input type="number" name="num">
+            <button type="submit" class="boton-formulario">Enviar</button>
+            </form>
+            {% if resultado is true %}
+                <p>Has adivinado el número. El numero era {{ numero_random }}</p>
+            {% else %}
+                <p>No has adivinado el número. El numero era {{ numero_random }}</p>
+            {% endif %}
+        </div>
+    </body>
