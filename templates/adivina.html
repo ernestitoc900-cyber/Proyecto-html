@@ -15,8 +15,10 @@
             {% if resultado is not none %}
                 {% if resultado is true %}
                     <p>Has adivinado el número. El numero era {{ numero_random }}</p>
+                    <img src="{{ url_for('static', filename='css/imagen/Adivinaste.jpg') }}" width="200">
                 {% else %}
                     <p>No has adivinado el número. El numero era {{ numero_random }}</p>
+                    <img src="{{ url_for('static', filename='css/imagen/no_adivinaste.jpg') }}" width="200">
                 {% endif %}
             {% endif %}
         </div>
